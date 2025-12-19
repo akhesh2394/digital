@@ -1,0 +1,15 @@
+{
+  "cantica": "inferno",
+  "canto": 1,
+  "title": "Canto 1 (sample content)",
+  "italian": "ITALIAN TEXT PLACEHOLDER\\n\\nAdd the canto here (or link out).",
+  "mandelbaum": "MANDELBAUM TRANSLATION PLACEHOLDER\\n\\nAdd only if you have rights/licensing.",
+  "longfellow": "LONGFELLOW TRANSLATION PLACEHOLDER\\n\\n(Verify public-domain status in your jurisdiction.)",
+  "commentary": "COMMENTARY PLACEHOLDER\\n\\nWrite a paragraph-by-paragraph commentary here.",
+  "images": [
+    {
+      "src": "/images/sample-illustration.svg",
+      "caption": "Sample illustration (replace with your own, or remove)."
+    }
+  ]
+}

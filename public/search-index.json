@@ -1,0 +1,64 @@
+{
+  "docs": [
+    {
+      "id": "page:about",
+      "title": "About",
+      "href": "/about",
+      "body": "Replace this with your project description, editorial policy, and acknowledgements."
+    },
+    {
+      "id": "page:submit",
+      "title": "Submit",
+      "href": "/submit",
+      "body": "Provide submission guidelines and a contact method. You can wire this up to email or a form backend later."
+    },
+    {
+      "id": "page:intertextual",
+      "title": "Intertextual Dante",
+      "href": "/intertextual",
+      "body": "Add cross-references, sources, bibliography entries, and related texts here."
+    },
+    {
+      "id": "page:dante-course",
+      "title": "The Dante Course",
+      "href": "/dante-course",
+      "body": "Add a lecture list (titles + links), syllabus notes, and reading schedule."
+    },
+    {
+      "id": "page:images",
+      "title": "Image",
+      "href": "/images",
+      "body": "Add galleries (e.g., early print editions / illustrations) and metadata."
+    },
+    {
+      "id": "page:sound",
+      "title": "Sound",
+      "href": "/sound",
+      "body": "Add audio recordings, recitations, or lectures. Embed YouTube or host audio files."
+    },
+    {
+      "id": "page:history",
+      "title": "History",
+      "href": "/history",
+      "body": "Add historical context essays, timelines, maps, and reference material."
+    },
+    {
+      "id": "page:texts",
+      "title": "Text",
+      "href": "/texts",
+      "body": "Add supporting primary texts, translations, or editorial notes (only content you have rights to publish)."
+    },
+    {
+      "id": "canto:inferno:1",
+      "title": "Inferno 1: Canto 1 (sample content)",
+      "href": "/dante/divine-comedy/inferno/1",
+      "body": "ITALIAN TEXT PLACEHOLDER\\n\\nAdd the canto here (or link out).\n\nMANDELBAUM TRANSLATION PLACEHOLDER\\n\\nAdd only if you have rights/licensing.\n\nLONGFELLOW TRANSLATION PLACEHOLDER\\n\\n(Verify public-domain status in your jurisdiction.)\n\nCOMMENTARY PLACEHOLDER\\n\\nWrite a paragraph-by-paragraph commentary here."
+    },
+    {
+      "id": "canto:inferno:2",
+      "title": "Inferno 2: Canto 2 (sample content)",
+      "href": "/dante/divine-comedy/inferno/2",
+      "body": "ITALIAN TEXT PLACEHOLDER\n\nMANDELBAUM TRANSLATION PLACEHOLDER\n\nLONGFELLOW TRANSLATION PLACEHOLDER\n\nCOMMENTARY PLACEHOLDER"
+    }
+  ]
+}
